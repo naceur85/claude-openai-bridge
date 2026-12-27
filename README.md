@@ -79,3 +79,5 @@ Créez vos propres clés, ne les partagez jamais, et n'envoyez aucune donnée co
 Yassine Naceur
 
 This is a personal project, not affiliated with Anthropic, OpenAI or Cloudflare.
+
+Deployed automatically from GitHub with Cloudflare Workers Builds.
